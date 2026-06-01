@@ -1,0 +1,10 @@
+.teste {
+  justify-content: center;
+  display: flex;
+}
+
+.a {
+  justify-content: center;
+  display: flex;
+  height: 100px;
+}
